@@ -8,7 +8,7 @@ from sentinelml.data.analysis import explore, quality_checks
 from sentinelml.data.cli import main
 from sentinelml.data.schema import LABEL
 from sentinelml.data.store import IntegrityError, load_dataset, load_manifest, load_split
-from tests.data.conftest import CI_CONFIG
+from tests.conftest import CI_CONFIG
 
 # Changes only if the generator, its CI config or the schema changes on purpose.
 CI_FINGERPRINT = "a34fc9080c491c2128e661d313e224dfaed988d14ab2ec82a926798b58005c8f"

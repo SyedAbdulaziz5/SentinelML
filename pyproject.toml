@@ -7,11 +7,13 @@ requires-python = ">=3.12,<3.13"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
+    "joblib>=1.6.0",
     "numpy>=2.5.5",
     "pandas>=3.1.2",
     "pyarrow>=26.0.1",
     "pydantic>=2.10",
     "pydantic-settings>=2.7",
+    "scikit-learn>=1.9.1",
 ]
 
 [dependency-groups]
@@ -25,6 +27,7 @@ dev = [
 
 [project.scripts]
 sentinelml-data = "sentinelml.data.cli:main"
+sentinelml-features = "sentinelml.features.cli:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -56,3 +59,7 @@ plugins = ["pydantic.mypy"]
 testpaths = ["tests"]
 pythonpath = ["."]
 addopts = "--strict-markers --strict-config"
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "joblib.*"]
+ignore_missing_imports = true

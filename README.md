@@ -5,7 +5,8 @@
 A transaction fraud detection platform covering the machine learning lifecycle:
 data, training, evaluation, serving, monitoring and controlled model promotion.
 
-> **Status: early development.** The foundation and data pipeline are in place. There is no trained
+> **Status: early development.** The foundation, data pipeline and feature
+> engineering are in place. There is no trained
 > model yet, so there are no results to report.
 
 This is a demonstration and research project. It is not a real banking decision
@@ -15,7 +16,7 @@ system and must not be used with real customer financial data.
 
 - [x] Project foundation and CI
 - [x] Data generation, ingestion and validation
-- [ ] Feature engineering
+- [x] Feature engineering
 - [ ] Model training, comparison and MLflow tracking
 - [ ] Evaluation, decision thresholds and SHAP explanations
 - [ ] FastAPI inference service with PostgreSQL
@@ -47,7 +48,8 @@ uv run sentinelml-data prepare
 ```
 
 See [docs/data-pipeline.md](docs/data-pipeline.md) for the individual steps, drift
-scenarios and the IEEE-CIS dataset.
+scenarios and the IEEE-CIS dataset, and
+[docs/feature-engineering.md](docs/feature-engineering.md) for the model inputs.
 
 Run the same checks as CI:
 
