@@ -35,7 +35,8 @@ flowchart LR
 
 | Path | Purpose | Status |
 |---|---|---|
-| `src/sentinelml/` | Python package; configuration and logging so far | Built |
+| `src/sentinelml/` | Python package; configuration, logging and data pipeline so far | Built |
+| `configs/` | Synthetic dataset settings | Built |
 | `tests/` | Python tests | Built |
 | `compose.yaml` | Local services; PostgreSQL so far | Built |
 | `docs/decisions/` | Records of important choices | Built |

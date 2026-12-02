@@ -21,8 +21,11 @@ class LogLevel(StrEnum):
     ERROR = "ERROR"
 
 
-class Settings(BaseSettings):
-    """Every variable is prefixed with SENTINELML_, for example SENTINELML_LOG_LEVEL."""
+class StorageSettings(BaseSettings):
+    """Local paths. Separate so that data and training tools need no database password.
+
+    Every variable is prefixed with SENTINELML_, for example SENTINELML_DATA_DIR.
+    """
 
     model_config = SettingsConfigDict(
         env_prefix="SENTINELML_",
@@ -31,11 +34,15 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    environment: Environment = Environment.LOCAL
-    log_level: LogLevel = LogLevel.INFO
-
     data_dir: Path = Path("data")
     artifact_dir: Path = Path("artifacts")
+
+
+class Settings(StorageSettings):
+    """Full application settings."""
+
+    environment: Environment = Environment.LOCAL
+    log_level: LogLevel = LogLevel.INFO
 
     postgres_host: str = "127.0.0.1"
     postgres_port: int = Field(default=55432, ge=1, le=65535)

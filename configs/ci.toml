@@ -1,0 +1,6 @@
+# Small deterministic dataset for tests and CI.
+seed = 7
+rows = 5_000
+cards = 300
+days = 60
+fraud_rate = 0.04

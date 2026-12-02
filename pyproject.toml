@@ -7,6 +7,9 @@ requires-python = ">=3.12,<3.13"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
     "pydantic>=2.10",
     "pydantic-settings>=2.7",
 ]
@@ -14,10 +17,14 @@ dependencies = [
 [dependency-groups]
 dev = [
     "mypy>=1.14",
+    "pandas-stubs>=3.1.0.261029",
     "pytest>=8.3",
     "pytest-cov>=6.0",
     "ruff>=0.9",
 ]
+
+[project.scripts]
+sentinelml-data = "sentinelml.data.cli:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -47,4 +54,5 @@ plugins = ["pydantic.mypy"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "--strict-markers --strict-config"

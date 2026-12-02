@@ -1,0 +1,16 @@
+# Default synthetic dataset. Unlisted options use the defaults in
+# src/sentinelml/data/synthetic.py.
+seed = 42
+rows = 100_000
+cards = 5_000
+days = 180
+fraud_rate = 0.03
+unusual_legitimate_rate = 0.06
+
+# none, high_value_surge, shifted_hours, device_change or unfamiliar_categories
+drift = "none"
+
+[patterns]
+takeover = 0.45
+card_testing = 0.30
+stealth = 0.25
