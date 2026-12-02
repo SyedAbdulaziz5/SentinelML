@@ -5,7 +5,7 @@ import pytest
 
 from sentinelml.data.synthetic import SyntheticConfig, generate, load_config
 
-CI_CONFIG = Path(__file__).parents[2] / "configs" / "ci.toml"
+CI_CONFIG = Path(__file__).parents[1] / "configs" / "ci.toml"
 
 
 @pytest.fixture(scope="session")
