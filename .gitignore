@@ -1,0 +1,48 @@
+# Private planning notes
+/notes.txt
+/notes.original.txt
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+
+# Data and model artifacts
+/data/
+/artifacts/
+/mlruns/
+/mlartifacts/
+*.joblib
+*.pkl
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/dist/
+
+# Node
+node_modules/
+.next/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# Local tools
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
